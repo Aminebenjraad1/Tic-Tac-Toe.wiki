@@ -77,6 +77,9 @@ La LPKF nos permitió fabricar un prototipo funcional de la placa sin necesidad 
 ```bash
 git clone https://github.com/usuario/3-en-raya-MOP.git
 cd 3-en-raya-MOP
+
+---
+
 ## ⚙️ Instalación y Configuración  
 
 ### 2️⃣ Abrir los archivos en Arduino IDE  
