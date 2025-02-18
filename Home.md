@@ -13,7 +13,7 @@
 ✔️ **Expansor de pines MCP23X17** para manejar más entradas/salidas sin ocupar todos los pines de Arduino.  
 ✔️ **Sistema automático de turnos** y detección de victorias.  
 
----
+--- 
 
 ## 🤖 ¿Qué es Arduino?  
 
@@ -21,16 +21,18 @@
 
 Para este proyecto utilizamos un **Arduino** (modelo ATmega328P), que gestiona la pantalla TFT, los botones, los LEDs y el buzzer.
 
----
+--- 
 
 ## 🏭 Fabricación de la PCB con LPKF  
 
 Para la fabricación de la **PCB (Placa de Circuito Impreso)**, utilizamos la **máquina LPKF**, que es un sistema de **fresado y grabado de PCBs**.
 
-### 🔹 ¿Qué es la LPKF?  
+### 🔹 ¿Qué es la LPKF?
+  
 La **LPKF (Laser & Electronics)** es una máquina especializada en la creación de **prototipos de PCB** mediante **fresado mecánico**. Se usa para eliminar el cobre sobrante de una placa y dejar los caminos eléctricos que interconectan los componentes.
 
 ### 🔹 Proceso de fabricación con LPKF:  
+
 1. **Diseño del circuito** en software de PCB como **Eagle, KiCad o Altium**.  
 2. **Exportación de archivos Gerber**, que contienen la información de las pistas y perforaciones.  
 3. **Carga del diseño en la LPKF**, donde se ajusta la profundidad y velocidad del fresado.  
