@@ -76,7 +76,7 @@ La LPKF nos permitió fabricar un prototipo funcional de la placa sin necesidad 
 ## ⚙️ Instalación y Configuración  
 
 1️⃣ **Descargar el código**  
-```bash
+
 git clone https://github.com/usuario/3-en-raya-MOP.git
 
 ---
