@@ -19,6 +19,8 @@
 
 El **ATmega328P** es un microcontrolador de 8 bits de la familia AVR, fabricado por Atmel (ahora parte de Microchip). Es el corazón de muchas placas de desarrollo, incluido el popular **Arduino UNO**. Entre sus características destacan:
 
+![](https://electrojoan.com/wp-content/uploads/2014/01/atmega328p.jpg)
+
 - **Arquitectura RISC:** Permite ejecutar instrucciones de manera eficiente.
 - **32 KB de memoria flash:** Utilizados para almacenar el programa.
 - **2 KB de SRAM:** Para el manejo de variables durante la ejecución.
