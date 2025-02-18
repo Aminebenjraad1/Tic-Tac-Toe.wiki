@@ -16,14 +16,17 @@
 ---
 
 ## 🤖 ¿Qué es el ATmega328P?
-El ATmega328P es un microcontrolador de 8 bits de la familia AVR, fabricado por Atmel. Es el corazón de muchas placas de desarrollo, incluido el popular Arduino UNO. Entre sus características destacan:
 
-- 32 KB de memoria flash: Utilizados para almacenar el programa.
-- 2 KB de SRAM: Para el manejo de variables durante la ejecución.
-- 1 KB de EEPROM: Permite guardar datos de forma no volátil.
-- Velocidad de reloj de 16 MHz: Brinda un equilibrio entre rendimiento y consumo de energía.
-- Amplia cantidad de pines de entrada/salida (I/O): Facilita la conexión de sensores, LEDs, botones y otros periféricos.
-En este proyecto, el ATmega328P (con bootloader) se encarga de gestionar la pantalla TFT, los botones físicos, los LEDs RGB y el buzzer, coordinando la lógica del juego 3 en Raya MOP.
+El **ATmega328P** es un microcontrolador de 8 bits de la familia AVR, fabricado por Atmel (ahora parte de Microchip). Es el corazón de muchas placas de desarrollo, incluido el popular **Arduino UNO**. Entre sus características destacan:
+
+- **Arquitectura RISC:** Permite ejecutar instrucciones de manera eficiente.
+- **32 KB de memoria flash:** Utilizados para almacenar el programa.
+- **2 KB de SRAM:** Para el manejo de variables durante la ejecución.
+- **1 KB de EEPROM:** Permite guardar datos de forma no volátil.
+- **Velocidad de reloj de 16 MHz:** Brinda un equilibrio entre rendimiento y consumo de energía.
+- **Amplia cantidad de pines de entrada/salida (I/O):** Facilita la conexión de sensores, LEDs, botones y otros periféricos.
+
+En este proyecto, el **ATmega328P** (con bootloader) se encarga de gestionar la pantalla TFT, los botones físicos, los LEDs RGB y el buzzer, coordinando la lógica del juego **3 en Raya MOP**.
 
 ---
 
