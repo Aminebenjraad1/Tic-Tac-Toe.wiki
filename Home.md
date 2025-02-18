@@ -39,6 +39,8 @@ Para la fabricación de la **PCB (Placa de Circuito Impreso)**, se ha utilizado 
 ### 🔹 ¿Qué es la LPKF?  
 La **LPKF (Laser & Electronics)** es una máquina especializada en la creación de **prototipos de PCB** mediante **fresado mecánico**. Se utiliza para eliminar el cobre sobrante de una placa y dejar solo los caminos eléctricos que interconectan los componentes.
 
+![](https://www.lpkf.com/fileadmin/mediafiles/_processed_/0/8/csm_lpkf-protomat-s64-frontview_58078250c5.jpg)
+
 ### 🔹 Proceso de fabricación con LPKF:  
 1. **Diseño del circuito** en software de PCB como **Eagle, KiCad o Altium**.  
 2. **Exportación de archivos Gerber**, que contienen la información de las pistas y perforaciones.  
@@ -52,6 +54,8 @@ La LPKF permitió fabricar un prototipo funcional de la placa sin necesidad de e
 ---
 
 ## 📺 Explicación de la Pantalla TFT ST7789  
+
+![](https://www.icstation.com/images/uploads/14588_4.jpg)
 
 El código usa la librería **Adafruit ST7789** para manejar la pantalla TFT.  
 
@@ -67,6 +71,8 @@ El objetivo principal de la pantalla es **mostrar el estado actual del juego, in
 
 El juego cuenta con una **placa de circuito impreso (PCB) personalizada** que contiene **72 LEDs RGB WS2812B** organizados en el tablero de juego.  
 
+![](https://keebd.com/cdn/shop/products/WS2812B-RGB-LED-KEEBD-1664353665.jpg?v=1664353667)
+
 - **Se han utilizado LEDs WS2812B, similares a los de las tiras LED RGB direccionables**.  
 - **Cada LED se conecta en serie**, formando una única línea de datos.  
 - **El control se realiza a través de un solo pin del Arduino**, que envía señales a toda la cadena de LEDs.  
@@ -74,6 +80,8 @@ El juego cuenta con una **placa de circuito impreso (PCB) personalizada** que co
 ### 🔌 ¿Cómo están conectados los LEDs?  
 
 Los **WS2812B** son LEDs **direccionables**, lo que significa que cada uno tiene su propio chip de control y pueden ser controlados individualmente con una única línea de datos.  
+
+![](https://elecfreaks.com/wp-content/uploads/content/093017_0609_GettoKnowWS3.jpg)
 
 | LED WS2812B | Conexión en la PCB |
 |-------------|-------------------|
@@ -102,6 +110,8 @@ Los **WS2812B** son LEDs **direccionables**, lo que significa que cada uno tiene
 ---
 
 ## 🎮 Modo de Uso  
+
+![](https://curator-production.s3.us.cloud-object-storage.appdomain.cloud/uploads/md5-10bc4d3b74451c4a46ff626c5624482f-course_card.png)
 
 1. **Encender el dispositivo.**  
 2. Los jugadores toman turnos presionando los botones correspondientes.  
