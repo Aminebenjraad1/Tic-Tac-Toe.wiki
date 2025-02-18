@@ -42,12 +42,12 @@ La **LPKF (Laser & Electronics)** es una máquina especializada en la creación 
 ![](https://www.lpkf.com/fileadmin/mediafiles/_processed_/0/8/csm_lpkf-protomat-s64-frontview_58078250c5.jpg)
 
 ### 🔹 Proceso de fabricación con LPKF:  
-1. **Diseño del circuito** en software de PCB como **Eagle, KiCad o Altium**.  
-2. **Exportación de archivos Gerber**, que contienen la información de las pistas y perforaciones.  
-3. **Carga del diseño en la LPKF**, donde se ajustan la profundidad y velocidad del fresado.  
-4. **Fresado de la PCB**, eliminando el cobre innecesario y dejando solo las pistas.  
-5. **Perforación** para insertar los componentes electrónicos.  
-6. **Soldadura de los componentes** y prueba final.
+1. **Exportación de archivos Gerber**, que contienen la información de las pistas y perforaciones.  
+2. **Carga del diseño en la LPKF**, donde se ajustan la profundidad y velocidad del fresado.  
+3. **Fresado de la PCB**, eliminando el cobre innecesario y dejando solo las pistas.  
+4. **Perforación** para insertar los componentes electrónicos.  
+5. **Soldadura de los componentes** y prueba final.
+
 
 La LPKF permitió fabricar un prototipo funcional de la placa sin necesidad de enviarlo a una fábrica externa, agilizando el desarrollo.
 
